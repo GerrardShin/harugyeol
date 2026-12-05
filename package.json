@@ -1,6 +1,7 @@
 {
   "name": "harugyeol",
   "private": true,
+  "license": "MIT",
   "version": "0.1.0",
   "type": "module",
   "description": "근태·휴가·전자결재·업무를 한곳에서 관리하는 사내 업무 관리 사이트",

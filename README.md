@@ -127,6 +127,10 @@ npm install
 
 Stack: Node.js 24 (TypeScript run directly, Hono, built-in `node:sqlite`) · React 19 + Vite.
 
+### License
+
+[MIT](LICENSE)
+
 ---
 
 ## 한국어
@@ -245,3 +249,7 @@ npm install
 ```
 
 기술 스택: Node.js 24(TypeScript 직접 실행, Hono, 내장 `node:sqlite`) · React 19 + Vite.
+
+### 라이선스
+
+[MIT](LICENSE)
